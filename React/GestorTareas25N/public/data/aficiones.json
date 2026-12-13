@@ -1,0 +1,9 @@
+{
+    "aficiones" : [
+        {"id": "1" , "nombre": "baloncesto" , "descripcion": "Jugar al baloncesto los fines de semana" , "imagen": "https://i.etsystatic.com/27300994/r/il/4b0261/6803264245/il_1588xN.6803264245_4h10.jpg" },
+        {"id": "2" , "nombre": "animales" , "descripcion": "que me den compañia" , "imagen": "https://vitalcan.es/wp-content/uploads/dog-3428575_1280-e1575925171134.jpg"},
+        {"id": "3" , "nombre": "Ciclismo" , "descripcion": "paseos de dominguero" , "imagen":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL3OFDS5M7cqCNwdges-t3NjNDYbRWAKfPHoK6oPZhXw&s=10" },        
+        {"id": "4" , "nombre": "balonmano" , "descripcion": "paseos de dominguero" , "imagen":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL3OFDS5M7cqCNwdges-t3NjNDYbRWAKfPHoK6oPZhXw&s=10" }        
+    ]   
+
+}

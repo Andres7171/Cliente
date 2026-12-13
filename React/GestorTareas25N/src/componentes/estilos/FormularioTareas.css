@@ -1,0 +1,104 @@
+/* ===== Contenedor ===== */
+.formulario-tarea-contenedor {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* ===== Título ===== */
+.titulo-formulario {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #4f46e5;
+  margin: 0 0 0.25rem;
+}
+
+/* ===== Formulario ===== */
+.formulario-tarea {
+  display: flex;
+  gap: 0.5rem;
+  align-items: stretch;
+}
+
+/* ===== Input ===== */
+.input-tarea {
+  flex: 1;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.95rem;
+  color: #1f2937;
+  background-color: #f9fafb;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.input-tarea::placeholder {
+  color: #9ca3af;
+}
+
+.input-tarea:hover {
+  border-color: #c7d2fe;
+}
+
+.input-tarea:focus {
+  border-color: #4f46e5;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+/* ===== Botón ===== */
+.boton-agregar {
+  padding: 0 1.25rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #4f46e5;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.boton-agregar:hover:not(:disabled) {
+  background-color: #4338ca;
+}
+
+.boton-agregar:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.boton-agregar:disabled {
+  background-color: #c7d2fe;
+  color: #f3f4f6;
+  cursor: not-allowed;
+}
+
+/* ===== Debug (solo desarrollo) ===== */
+.debug-texto {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+.debug-texto code {
+  padding: 0.15rem 0.4rem;
+  background-color: #f3f4f6;
+  color: #4f46e5;
+  border-radius: 4px;
+  font-family: ui-monospace, "Cascadia Code", monospace;
+  font-size: 0.8rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .formulario-tarea {
+    flex-direction: column;
+  }
+
+  .boton-agregar {
+    padding: 0.7rem;
+  }
+}

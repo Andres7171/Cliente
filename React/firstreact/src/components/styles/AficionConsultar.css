@@ -1,0 +1,27 @@
+/* ===== Consulta de una afición (dentro del modal) ===== */
+.consulta-aficion {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Sobrescribe el h1 gigante de index.css */
+.titulo-consulta {
+  font-size: 28px;
+  letter-spacing: -0.3px;
+  margin: 0;
+  padding-bottom: 12px;
+  color: var(--accent);
+  text-transform: capitalize;
+  border-bottom: 2px solid var(--accent-bg);
+}
+
+.descripcion-consulta {
+  margin: 0;
+  padding: 14px 16px;
+  color: var(--text-h);
+  line-height: 1.5;
+  background: var(--accent-bg);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+}

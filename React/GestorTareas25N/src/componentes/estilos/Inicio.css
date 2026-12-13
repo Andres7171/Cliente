@@ -1,0 +1,67 @@
+/* ===== Contenedor principal ===== */
+.inicio {
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  background-color: #f9fafb;
+  color: #1f2937;
+  font-family: system-ui, -apple-system, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ===== Header ===== */
+.inicio__header {
+  text-align: center;
+  padding: 1rem 0 1.5rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.inicio__title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #4f46e5;
+  margin: 0 0 0.5rem;
+}
+
+.inicio__subtitle {
+  font-size: 0.95rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+/* ===== Secciones ===== */
+.inicio__formulario,
+.inicio__lista,
+.inicio__contador {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* ===== Contador destacado ===== */
+.inicio__contador {
+  text-align: center;
+  background: linear-gradient(135deg, #eef2ff, #e0e7ff);
+  border: 1px solid #c7d2fe;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .inicio {
+    padding: 1rem 0.75rem;
+  }
+
+  .inicio__title {
+    font-size: 1.5rem;
+  }
+
+  .inicio__formulario,
+  .inicio__lista,
+  .inicio__contador {
+    padding: 1rem;
+  }
+}

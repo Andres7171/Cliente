@@ -1,0 +1,98 @@
+/* ===== Contenedor ===== */
+.lista-tareas-contenedor {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* ===== Título ===== */
+.titulo-lista {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #4f46e5;
+  margin: 0 0 0.25rem;
+}
+
+/* ===== Lista ===== */
+.lista-tareas {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* ===== Cada tarea ===== */
+.tarea-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, border-color 0.2s ease,
+    transform 0.1s ease;
+}
+
+.tarea-item:hover {
+  background-color: #eef2ff;
+  border-color: #c7d2fe;
+}
+
+/* ===== Texto de la tarea ===== */
+.tarea-texto {
+  flex: 1;
+  font-size: 0.95rem;
+  color: #1f2937;
+  word-break: break-word;
+  line-height: 1.4;
+}
+
+/* ===== Botón eliminar ===== */
+.boton-eliminar {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #ef4444;
+  background-color: transparent;
+  border: 1px solid #fecaca;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease,
+    border-color 0.2s ease, transform 0.1s ease;
+}
+
+.boton-eliminar:hover {
+  color: #ffffff;
+  background-color: #ef4444;
+  border-color: #ef4444;
+  transform: scale(1.1);
+}
+
+.boton-eliminar:active {
+  transform: scale(0.95);
+}
+
+.boton-eliminar:focus-visible {
+  outline: 2px solid #4f46e5;
+  outline-offset: 2px;
+}
+
+/* ===== Estado vacío ===== */
+.lista-vacia {
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #6b7280;
+  background-color: #f9fafb;
+  border: 1px dashed #d1d5db;
+  border-radius: 8px;
+  margin: 0;
+}
