@@ -68,23 +68,66 @@
   gap: 8px;
 }
 
-/* Botón Consultar: borde morado que se rellena */
-.boton-consultar {
+/* Botones de cada afición: borde de color que se rellena al pasar el ratón */
+.boton-consultar,
+.boton-editar,
+.boton-borrar {
   padding: 6px 14px;
   font: inherit;
   font-size: 14px;
   font-weight: 600;
-  color: var(--accent);
   background: transparent;
-  border: 2px solid var(--accent);
+  border: 2px solid;
   border-radius: 6px;
   cursor: pointer;
-  transition: background-color 0.2s, color 0.2s;
+  transition: background-color 0.2s, color 0.2s, transform 0.1s;
+}
+
+.boton-consultar:hover,
+.boton-editar:hover,
+.boton-borrar:hover {
+  color: #fff;
+}
+
+/* Consultar: morado */
+.boton-consultar {
+  color: var(--accent);
+  border-color: var(--accent);
 }
 
 .boton-consultar:hover {
-  color: #fff;
   background: var(--accent);
+}
+
+/* Editar: naranja */
+.boton-editar {
+  color: #f59e0b;
+  border-color: #f59e0b;
+}
+
+.boton-editar:hover {
+  background: #f59e0b;
+}
+
+/* Borrar: rojo */
+.boton-borrar {
+  color: #ef4444;
+  border-color: #ef4444;
+}
+
+.boton-borrar:hover {
+  background: #ef4444;
+}
+
+.boton-editar:active,
+.boton-borrar:active {
+  transform: scale(0.97);
+}
+
+.boton-editar:focus-visible,
+.boton-borrar:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 /* Botón Añadir afición: grande y relleno */

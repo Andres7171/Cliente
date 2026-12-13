@@ -9,6 +9,12 @@
       "id": "4d16",
       "nombre": "beisbol",
       "descripcion": "Sacando la bola de pista, si se puede"
+    },
+    {
+      "nombre": "jugar a la playyyy",
+      "descripcion": "en el sofa",
+      "id": "h-6CMY3ej5Q"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

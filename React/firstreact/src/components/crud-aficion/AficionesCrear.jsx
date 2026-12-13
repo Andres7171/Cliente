@@ -1,5 +1,7 @@
 import React, { useState } from 'react'
 import Swal from 'sweetalert2'
+import '../styles/FormularioAficion.css'
+import servicioAficiones from '../../servicios/servicioAficiones'
 
 export default function AficionesCrear({aficiones,setAficiones,onClose}) {
   
@@ -33,26 +35,48 @@ export default function AficionesCrear({aficiones,setAficiones,onClose}) {
 
     }
 
-    const createAficion=()=>{
-        if(validar===false){
-            Swal.fire({
-                title:'Hay errores en el Formulario',
-                text:``
-            })
+    const createAficion=(e)=>{
+        e.preventDefault()
+
+        if(validar()){
+            const nuevaAficion={
+                nombre:form.nombre,
+                descripcion:form.descripcion
+            }
+
+            servicioAficiones.create(nuevaAficion)
+                .then(response=>{
+                    Swal.fire({
+                        title:'Creada',
+                        text:'Aficion creada correctamente'
+                    })
+                    setForm({
+                        nombre:'',
+                        descripcion:''
+                    })
+                    nuevaAficion.id=response.data.id
+                    setAficiones((prevAficiones)=>[...prevAficiones,nuevaAficion])
+                    onClose()
+                })
+                .catch(error=>{
+                    Swal.fire('Error al crear afición')
+                })
         }
     }
 
     return (
     <>
-        <h4>Crear Aficion</h4>
-        <form onSubmit={createAficion} action="">
-            <label htmlFor="">Nombre</label>
-            <input type="text" />
+        <h4 className="titulo-form-aficion">Crear Aficion</h4>
+        <form onSubmit={createAficion} action="" className="form-aficion">
+            <label htmlFor="" className="label-aficion">Nombre</label>
+            <input className="input-aficion" name='nombre' value={form.nombre} onChange={handleChange} type="text" />
+            {errores.nombre && <p className="error-aficion">{errores.nombre}</p>}
 
-            <label htmlFor="">Descripcion</label>
-            <input type=""/>
+            <label htmlFor="" className="label-aficion">Descripcion</label>
+            <input className="input-aficion" name='descripcion' value={form.descripcion} onChange={handleChange} type=""/>
+            {errores.descripcion && <p className="error-aficion">{errores.descripcion}</p>}
 
-            <button type='submit'>Crear</button>
+            <button type='submit' className="boton-guardar">Crear</button>
 
         </form>
     </>

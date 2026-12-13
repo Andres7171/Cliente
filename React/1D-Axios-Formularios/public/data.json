@@ -9,6 +9,11 @@
       "id": "4d16",
       "nombre": "beisbol",
       "descripcion": "Sacando la bola de pista, si se puede"
+    },
+    {
+      "id": "3c58",
+      "nombre": "jugar a la play",
+      "descripcion": "en el sofa"
     }
   ]
 }

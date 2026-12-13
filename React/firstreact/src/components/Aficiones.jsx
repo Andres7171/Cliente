@@ -4,6 +4,9 @@ import Swal from "sweetalert2";
 import Modal from "./Modal";
 import AficionConsultar from "./crud-aficion/AficionConsultar";
 import "./styles/Aficiones.css";
+import AficionesCrear from "./crud-aficion/AficionesCrear";
+import AficionesEditar from "./crud-aficion/AficionesEditar";
+import AficionesBorrar from "./crud-aficion/AficionesBorrar";
 
 export default function Aficiones() {
   
@@ -24,6 +27,21 @@ export default function Aficiones() {
     setAficionSeleccionada(aficion)
     gestionarModal('consultar',true)
   }
+
+  const crearAficion=()=>{
+    gestionarModal('crear',true)
+  }
+
+  const editarAficion=(aficion)=>{
+    setAficionSeleccionada(aficion)
+    gestionarModal('editar',true)
+  }
+
+  const borrarAficion=(aficion)=>{
+    AficionesBorrar(aficion,aficiones,setAficiones)
+  }
+
+
   
   useEffect(()=>{
     servicioAficiones.getAll()
@@ -52,15 +70,26 @@ export default function Aficiones() {
                         <strong className="nombre-aficion">{aficion.nombre}:</strong><p className="descripcion-aficion">{aficion.descripcion}</p>
                         <div className="botones-aficion">
                             <button className="boton-consultar" onClick={()=>{consultarAficion(aficion)}}>Consultar</button>
+                            <button className="boton-editar" onClick={()=>editarAficion(aficion)}>Editar</button>
+                            <button className="boton-borrar" onClick={()=>borrarAficion(aficion)}>Borrar</button>
                         </div>
                     </li>
                 ))
             )
         }
       </ul>
-      <button className="boton-anadir">Añadir Aficion</button>
+      <button onClick={crearAficion} className="boton-anadir">Añadir Aficion</button>
+      
       <Modal isOpen={modales.consultar} onClose={()=>gestionarModal('consultar',false)}>
         <AficionConsultar aficion={aficionSeleccionada}/>
+      </Modal>
+
+      <Modal isOpen={modales.crear} onClose={()=>gestionarModal('crear',false)}>
+        <AficionesCrear setAficiones={setAficiones} onClose={()=>gestionarModal('crear',false)} />
+      </Modal>
+
+      <Modal isOpen={modales.editar} onClose={()=>gestionarModal('editar',false)}>
+        <AficionesEditar aficion={aficionSeleccionada} setAficiones={setAficiones} onClose={()=>gestionarModal('editar',false)} />
       </Modal>
     </section>
   );
