@@ -1,0 +1,78 @@
+/* ===== Ficha de una ruta (dentro del modal) ===== */
+.consulta-ruta {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Foto enmarcada como una postal */
+.imagen-consulta {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  background: var(--code-bg);
+  border: 6px solid #fff;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(60, 40, 20, 0.25);
+}
+
+.titulo-consulta {
+  font-family: var(--heading);
+  font-size: 30px;
+  letter-spacing: 0.3px;
+  margin: 0;
+  color: var(--bosque);
+}
+
+.ubicacion-consulta {
+  margin-top: -8px;
+  font-style: italic;
+  color: var(--text);
+}
+
+/* Altura, duración y dificultad en tres placas de madera */
+.datos-consulta {
+  display: flex;
+  gap: 10px;
+}
+
+.dato-consulta {
+  flex: 1;
+  padding: 10px;
+  text-align: center;
+  background: linear-gradient(180deg, var(--madera), var(--tierra));
+  border: 2px solid #4e3826;
+  border-radius: 6px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.etiqueta-consulta {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #e6d6b8;
+}
+
+.valor-consulta {
+  font-family: var(--heading);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--crema);
+}
+
+/* Descripción como una nota del cuaderno de ruta */
+.descripcion-consulta {
+  margin: 0;
+  padding: 14px 16px;
+  color: var(--text-h);
+  line-height: 1.6;
+  background: #f1e7d2;
+  border-left: 5px solid var(--musgo);
+  border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+  .datos-consulta {
+    flex-direction: column;
+  }
+}

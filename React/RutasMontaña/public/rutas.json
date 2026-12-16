@@ -1,0 +1,64 @@
+{
+  "rutas": [
+    {
+      "id": "a3f1",
+      "nombre": "Aneto",
+      "ubicacion": "Pirineo aragonés, Huesca",
+      "dificultad": "Difícil",
+      "altura": 3404,
+      "duracion": 10,
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/9/93/Aneto_01.jpg",
+      "descripcion": "Techo de los Pirineos. Salida desde La Besurta pasando por el refugio de La Renclusa, el glaciar y el Paso de Mahoma. Desnivel: 1.500 m. Distancia: 18 km ida y vuelta."
+    },
+    {
+      "id": "b7c2",
+      "nombre": "Mulhacén",
+      "ubicacion": "Sierra Nevada, Granada",
+      "dificultad": "Fácil",
+      "altura": 3479,
+      "duracion": 6,
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Mulhacen_north_face.JPG/960px-Mulhacen_north_face.JPG",
+      "descripcion": "La cumbre más alta de la península. Salida desde el Alto del Chorrillo (bus desde Capileira) por la ladera sur. Desnivel: 800 m. Distancia: 13 km ida y vuelta."
+    },
+    {
+      "id": "c9d4",
+      "nombre": "Teide",
+      "ubicacion": "Tenerife, Canarias",
+      "dificultad": "Media",
+      "altura": 3715,
+      "duracion": 8,
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Teide_and_Caldera_2006.jpg/960px-Teide_and_Caldera_2006.jpg",
+      "descripcion": "Volcán y techo de España. Salida desde Montaña Blanca subiendo al refugio de Altavista; el tramo final al cráter necesita permiso. Desnivel: 1.370 m. Distancia: 17 km ida y vuelta."
+    },
+    {
+      "id": "d2e8",
+      "nombre": "Monte Perdido",
+      "ubicacion": "Pirineo aragonés, Huesca",
+      "dificultad": "Difícil",
+      "altura": 3355,
+      "duracion": 12,
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Macizo_d%27as_Tres_Serols.jpg",
+      "descripcion": "Corazón del Parque Nacional de Ordesa. Salida desde la Pradera de Ordesa por la Cola de Caballo y el refugio de Góriz. Desnivel: 2.050 m. Distancia: 30 km ida y vuelta."
+    },
+    {
+      "id": "e5b6",
+      "nombre": "Naranjo de Bulnes",
+      "ubicacion": "Picos de Europa, Asturias",
+      "dificultad": "Muy difícil",
+      "altura": 2519,
+      "duracion": 9,
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Pico_Urriello_Asturias.JPG/960px-Pico_Urriello_Asturias.JPG",
+      "descripcion": "El Picu Urriellu. Salida desde Pandébano hasta la Vega de Urriellu; la cima solo se alcanza escalando. Desnivel: 1.300 m. Distancia: 14 km ida y vuelta."
+    },
+    {
+      "id": "f8a3",
+      "nombre": "Almanzor",
+      "ubicacion": "Sierra de Gredos, Ávila",
+      "dificultad": "Media",
+      "altura": 2591,
+      "duracion": 8,
+      "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Pico_almanzor.JPG/1280px-Pico_almanzor.JPG",
+      "descripcion": "Techo del Sistema Central. Salida desde la Plataforma de Gredos por la Laguna Grande y el refugio Elola, con trepada final. Desnivel: 1.000 m. Distancia: 20 km ida y vuelta."
+    }
+  ]
+}

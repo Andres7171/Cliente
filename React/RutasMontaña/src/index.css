@@ -1,0 +1,135 @@
+/* ===== Paleta rústica de montaña ===== */
+:root {
+  /* Colores con nombre de montaña, para usarlos en cualquier CSS */
+  --crema: #f3ead7;      /* fondo de la página, como papel viejo */
+  --papel: #fbf6ea;      /* fondo de tarjetas y modales */
+  --tierra: #6b4f36;     /* marrón tierra */
+  --madera: #8b5e3c;     /* marrón madera */
+  --musgo: #4a6b3a;      /* verde musgo (color principal) */
+  --bosque: #2f4a2c;     /* verde bosque oscuro */
+  --piedra: #8a8578;     /* gris piedra */
+  --ocre: #b9822a;       /* amarillo ocre */
+  --terracota: #b5533c;  /* rojo terracota */
+
+  /* Variables que ya usan los componentes */
+  --text: #6b5a48;
+  --text-h: #2b2219;
+  --bg: var(--papel);
+  --border: #d8c9ad;
+  --code-bg: #ece1cb;
+  --accent: var(--musgo);
+  --accent-bg: rgba(74, 107, 58, 0.12);
+  --accent-border: rgba(74, 107, 58, 0.5);
+  --shadow:
+    rgba(60, 40, 20, 0.14) 0 8px 18px -4px, rgba(60, 40, 20, 0.08) 0 3px 6px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: Georgia, 'Palatino Linotype', 'Book Antiqua', serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--crema);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+/* Fondo: papel crema con siluetas de montañas abajo */
+body {
+  margin: 0;
+  background-color: var(--crema);
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 220' preserveAspectRatio='none'%3E%3Cpath fill='%234a6b3a' fill-opacity='.16' d='M0 220V120l120-60 100 50 120-80 130 90 90-40 120 60 120-90 130 80 120-60 130 50 120-80 140 70v110z'/%3E%3Cpath fill='%232f4a2c' fill-opacity='.22' d='M0 220v-60l150-50 110 40 140-60 120 70 130-40 130 50 120-60 140 55 120-40 140 45 140-30v80z'/%3E%3C/svg%3E"),
+    radial-gradient(circle at 20% 10%, rgba(139, 94, 60, 0.06), transparent 40%),
+    radial-gradient(circle at 80% 30%, rgba(74, 107, 58, 0.06), transparent 45%);
+  background-repeat: no-repeat;
+  background-position: bottom, top left, top right;
+  background-size: 100% 220px, auto, auto;
+  background-attachment: fixed;
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding-bottom: 140px;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 700;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -0.5px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
+
+/* ===== SweetAlert con los colores de montaña ===== */
+.swal2-popup {
+  font-family: var(--sans);
+  background: var(--papel);
+  border: 3px double var(--madera);
+  border-radius: 12px;
+}
+
+.swal2-title {
+  font-family: var(--heading);
+  color: var(--text-h);
+}
+
+.swal2-html-container {
+  color: var(--text);
+}
+
+/* Verde por defecto; si un Swal pone su propio confirmButtonColor (como Borrar), gana ese */
+.swal2-styled.swal2-confirm {
+  --swal2-confirm-button-background-color: var(--musgo);
+}
